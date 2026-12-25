@@ -1,0 +1,7 @@
+node_modules/
+shots/
+*.log
+postgrest
+pgrst.tar.xz
+package.json
+package-lock.json

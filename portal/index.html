@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QEjxNs2M2InpPAbq9fFOBCirsaerNd36xjXMIoHTXPQ='; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; base-uri 'self'; form-action 'self'">
+  <title>Portal | Divine Favour International School</title>
+  <meta name="theme-color" content="#1278c0">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portal.css">
+  <script type="importmap">
+    { "imports": {
+        "preact": "./vendor/preact.module.js",
+        "preact/hooks": "./vendor/hooks.module.js",
+        "htm": "./vendor/htm.module.js"
+    } }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <div class="boot">
+      <img src="../assets/img/crest.png" alt="" width="72" height="74">
+      <p>Loading the portal…</p>
+      <noscript><p>The portal needs JavaScript. Please turn it on in your browser settings.</p></noscript>
+    </div>
+  </div>
+  <script src="config.js"></script>
+  <script src="vendor/supabase.js"></script>
+  <script src="vendor/papaparse.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

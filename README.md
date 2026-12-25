@@ -29,3 +29,20 @@ The header, footer and Get in touch box are repeated in each page, so change the
 ## Domain
 
 `CNAME` tells GitHub Pages to serve the site at www.divinefavourschool.com. Don't delete it.
+
+## School portal (`/portal/`)
+
+A private school management system for staff and parents, at `/portal/`. It is built on Supabase (database, sign-in, private files and one server function) and hidden from search engines.
+
+| Folder | What's in it |
+|---|---|
+| `portal/` | The portal's pages and code. Plain HTML, CSS and JavaScript, no build step. `portal/config.js` holds the Supabase address and **public** key. |
+| `supabase/migrations/` | The database, in order. Run them in the Supabase SQL Editor. |
+| `supabase/functions/admin-users/` | The only code allowed to create accounts and change roles. It runs on Supabase. |
+| `supabase/bootstrap_first_super_admin.sql` | Run once to make the first Super Admin. |
+| `supabase/tests/` | Permission tests and a local test stack. Fictional data only. |
+| `docs/portal/` | Setup guide, Phase reports and the draft privacy notice. |
+
+**Never** put real pupils' data, the database password, or the `service_role` / secret key in this repository.
+
+Start with `docs/portal/SETUP-GUIDE.md`.
